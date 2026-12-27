@@ -1,0 +1,67 @@
+name: Bug report
+description: Something does not work the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check that the bug still happens in the [latest release](https://github.com/erikpuw/puwdesk/releases/latest). English and Vietnamese are both fine.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you saw and what you expected. A screenshot or short recording helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Choose the Fishing Island theme
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: puwdesk version
+      description: Shown in the settings window.
+      placeholder: 1.0.6
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win + R and run winver.
+      placeholder: Windows 11 25H2, build 26200
+    validations:
+      required: true
+  - type: dropdown
+    id: wallpaper
+    attributes:
+      label: Wallpaper in use
+      options:
+        - Floating Garden
+        - Ba Na Hills
+        - Fishing Island
+        - Video
+        - Picture
+        - Not sure
+  - type: textarea
+    id: file
+    attributes:
+      label: Video or picture
+      description: If one file causes the problem, give its type, size in pixels and, for a video, the codec (H.264, HEVC...).
+  - type: textarea
+    id: display
+    attributes:
+      label: Display setup
+      description: Give the number of screens, their scale (100%, 150%...) and the graphics card. A laptop may have two.
+  - type: textarea
+    id: other
+    attributes:
+      label: Other desktop tools
+      description: Name any other wallpaper, desktop icon or taskbar tool you use. They can clash with puwdesk.
