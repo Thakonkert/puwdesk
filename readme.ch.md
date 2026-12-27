@@ -109,6 +109,10 @@ cargo build --release --locked
 
 主题的美术素材不在此仓库中，因此自行构建的版本只能显示视频和图片。另请参阅[哪些内容会放到 GitHub](docs/github-content.md)（越南语）。
 
+## 致谢
+
+感谢 [hamim7xa-eng](https://github.com/hamim7xa-eng) 将[哪些内容会放到 GitHub](docs/github-content.en.md)翻译成英文。
+
 ## 许可证
 
 源代码采用 [MIT](LICENSE) 许可证。随附库的许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

@@ -109,6 +109,10 @@ cargo build --release --locked
 
 Tranh của các theme không có trong repo, nên bản tự build chỉ dùng được video và ảnh. Xem thêm [nội dung đưa lên GitHub](docs/github-content.md).
 
+## Lời cảm ơn
+
+Cảm ơn [hamim7xa-eng](https://github.com/hamim7xa-eng) đã dịch trang [nội dung đưa lên GitHub](docs/github-content.en.md) sang tiếng Anh.
+
 ## Giấy phép
 
 Mã nguồn theo giấy phép [MIT](LICENSE). Giấy phép của các thư viện dùng kèm nằm trong [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

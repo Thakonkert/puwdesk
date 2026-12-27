@@ -109,6 +109,10 @@ cargo build --release --locked
 
 テーマの絵はこのリポジトリに含まれていないため、自分でビルドしたものでは動画と画像だけを表示できます。[GitHub に載せる内容](docs/github-content.md)（ベトナム語）もご覧ください。
 
+## 謝辞
+
+[hamim7xa-eng](https://github.com/hamim7xa-eng) さんが[GitHub に載せる内容](docs/github-content.en.md)を英語に翻訳してくださいました。
+
 ## ライセンス
 
 ソースコードは [MIT](LICENSE) ライセンスです。同梱ライブラリのライセンスは [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) にあります。

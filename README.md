@@ -109,6 +109,10 @@ cargo build --release --locked
 
 The theme artwork is not in this repository, so your own build can only show videos and pictures. See also [what goes on GitHub](docs/github-content.en.md).
 
+## Thanks
+
+[hamim7xa-eng](https://github.com/hamim7xa-eng) translated [what goes on GitHub](docs/github-content.en.md) into English.
+
 ## License
 
 The source code is under the [MIT](LICENSE) license. Licenses for bundled libraries are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

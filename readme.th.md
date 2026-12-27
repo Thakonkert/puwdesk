@@ -109,6 +109,10 @@ cargo build --release --locked
 
 ภาพของธีมไม่ได้อยู่ในที่เก็บโค้ดนี้ เวอร์ชันที่คุณบิลด์เองจึงแสดงได้เฉพาะวิดีโอและรูปภาพ ดูเพิ่มเติมที่ [เนื้อหาที่นำขึ้น GitHub](docs/github-content.md) (ภาษาเวียดนาม)
 
+## ขอขอบคุณ
+
+ขอขอบคุณ [hamim7xa-eng](https://github.com/hamim7xa-eng) ที่แปล[เนื้อหาที่นำขึ้น GitHub](docs/github-content.en.md)เป็นภาษาอังกฤษ
+
 ## สัญญาอนุญาต
 
 ซอร์สโค้ดใช้สัญญาอนุญาต [MIT](LICENSE) ส่วนสัญญาอนุญาตของไลบรารีที่ใช้ร่วมอยู่ใน [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)

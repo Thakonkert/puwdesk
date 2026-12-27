@@ -109,6 +109,10 @@ cargo build --release --locked
 
 테마 그림은 이 저장소에 없으므로 직접 빌드한 버전에서는 동영상과 사진만 표시할 수 있습니다. [GitHub에 올리는 내용](docs/github-content.md)(베트남어)도 참고하세요.
 
+## 감사의 말
+
+[hamim7xa-eng](https://github.com/hamim7xa-eng) 님이 [GitHub에 올리는 내용](docs/github-content.en.md)을 영어로 번역해 주셨습니다.
+
 ## 라이선스
 
 소스 코드는 [MIT](LICENSE) 라이선스를 따릅니다. 함께 제공되는 라이브러리의 라이선스는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다.
