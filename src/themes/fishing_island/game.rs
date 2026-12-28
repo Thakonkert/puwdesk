@@ -885,7 +885,7 @@ impl Game {
                 let text = self.say_of(
                     [
                         "Trồng cây {}",
-                        "Planted: {} tree",
+                        "Planted {} tree",
                         "种下{}树",
                         "{}나무를 심었어요",
                         "{}の木を植えた",

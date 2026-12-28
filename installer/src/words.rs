@@ -60,7 +60,7 @@ pub const PICK_DIR: Words = [
     "เลือกโฟลเดอร์ติดตั้ง puwdesk",
 ];
 pub const START_WITH_WINDOWS: Words = [
-    "Khởi động cùng Windows",
+    "Chạy cùng Windows",
     "Start with Windows",
     "随 Windows 启动",
     "Windows 시작 시 실행",
@@ -108,7 +108,7 @@ pub const UAC_GRANTED: Words = [
     "• สิทธิ์ผู้ดูแล (UAC): ได้รับแล้ว",
 ];
 pub const UAC_ASKS: Words = [
-    "• Quyền quản trị (UAC): Sẽ hỏi khi bấm để ghi vào thư mục hệ thống",
+    "• Quyền quản trị (UAC): Sẽ hỏi khi ghi vào thư mục hệ thống",
     "• Administrator (UAC): Will prompt to write the system folder",
     "• 管理员权限 (UAC)：写入系统文件夹时会询问",
     "• 관리자 권한(UAC): 시스템 폴더에 쓸 때 확인합니다",
@@ -188,7 +188,7 @@ pub const UNINSTALL: Words = [
     "ถอนการติดตั้ง",
 ];
 pub const CLOSE: Words = [
-    "Đóng",
+    "Hủy",
     "Cancel",
     "取消",
     "취소",
@@ -217,7 +217,7 @@ pub const UNINSTALLING: Words = [
     "正在卸载…",
     "제거 중…",
     "アンインストール中…",
-    "กำลังถอน…",
+    "กำลังถอนการติดตั้ง…",
 ];
 pub const INSTALL_WAIT: Words = [
     "Đang cài đặt puwdesk, vui lòng chờ…",

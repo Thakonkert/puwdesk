@@ -10,7 +10,7 @@ The following are ignored by `.gitignore` and kept on the local machine:
 | --- | --- |
 | `assets/themes/` | Theme images, object atlases and theme shaders |
 | `tools/pack-theme/`, `scripts/build-sky-assets.py` | Tools for building and packaging themes; the packaging tool is a separate Cargo workspace, so the app builds without it |
-| `assets/pictures/` | Images available in the Background tab on first use |
+| `assets/pictures/` | Images available in the Pictures tab on first use |
 | `docs/assets/`, `docs/superpowers/`, `docs/releases/` | Reference images, prompts, design documents, internal plans and release notes for the project owner to copy when publishing a release |
 | `target/`, `dist/`, `*.log`, `*.mp4` | Build cache, builds, release packages, logs and private videos; the installer is published separately via GitHub Releases |
 | `.superpowers/`, `.gitnexus/`, `.codebase-memory/`, `.agents/`, `.codex/` | Local tool data and agent configuration |
